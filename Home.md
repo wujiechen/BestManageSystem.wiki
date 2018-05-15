@@ -1,1 +1,1 @@
-Welcome to the BestLibrarySystem wiki!
+欢迎来到BestManageSystem维基!
